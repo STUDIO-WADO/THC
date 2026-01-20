@@ -1,0 +1,8 @@
+{
+    "C_Cpp.default.includePath": [
+        "E:/Software/Keil_v5/ARM/ARMCLANG/include"
+    ],
+    "C_Cpp.default.compilerPath": "E:/Software/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+    "C_Cpp.default.intelliSenseMode": "windows-clang-arm",
+    "C_Cpp.default.cStandard": "c11"
+}
